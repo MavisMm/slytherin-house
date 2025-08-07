@@ -4,152 +4,404 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Slytherin House</title>
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <div class="logo">
-        <a href=""><img src="./img/Slytherin-Logo.png" alt="Slytherin Crest" /></a>
-      </div>
-      <nav>
-        <a href="#">Home</a>
-        <a href="#traits">Traits</a>
-        <a href="#famousPeople">Famous People</a>
-        <a href="#about">About</a>
-      </nav>
+    <header class="header" role="banner">
+        <nav class="navbar" zz>
+            <div class="nav-brand">
+                <div class="logo">
+                    <img src="./img/Slytherin-Logo.png" alt="Slytherin House Crest" class="crest-logo">
+                    <span class="house-name">Slytherin</span>
+                </div>
+            </div>
+            <ul class="nav-menu" role="menubar">
+                <li role="menuitem"><a href="#home">Home</a></li>
+                <li role="menuitem"><a href="#founder" >Founder</a></li>
+                <li role="menuitem"><a href="#traits"">Traits</a></li>
+                <li role="menuitem"><a href="#members">Members</a></li>
+                <li role="menuitem"><a href="#about">About</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
     </header>
-     <section class="fist-page ">
-        <div class="welcome-page fade-in">
-            <h1>Welcome to Slytherin House</h1>
-            <p>Home of the cunning and ambitious wizards and witches.</p>
-        </div>
-    </section>
-    <section class="fade-in" id="founder">
-      <div class="founder-section">
-        <h1>Founder: Salazar Slytherin</h1>
-        <img class="founder-image" src="./img/Salazar Slytherin.png" alt="" />
-        <p>
-          Salazar Slytherin was one of the four founding wizards of Hogwarts
-          School of Witchcraft and Wizardry. He was a brilliant, ambitious, and
-          powerful magician known for his mastery of dark arts and his
-          controversial beliefs about magical bloodlines.Salazar Slytherin
-          believed that only pure-blood witches and wizards (those born to
-          magical families) should be allowed to study at Hogwarts. He feared
-          that Muggle-borns might bring danger or weakness to the wizarding
-          world.This belief eventually led to serious conflict—especially with
-          Godric Gryffindor, who believed all magical children should be
-          welcomed regardless of their ancestry. Before leaving Hogwarts,
-          Salazar secretly built the Chamber of Secrets, a hidden room deep
-          below the castle. He placed a deadly Basilisk inside, which could only
-          be controlled by his true heir—someone who could also speak
-          Parseltongue.
-        </p>
-      </div>
-    </section>
 
-  
+     <section id="home" class="hero-section">
+            <div class="parallax-bg"></div>
+            <div class="hero-content">
+                <h1 class="hero-title animate-text">Welcome to Slytherin House</h1>
+                <p class="hero-subtitle animate-text">Home of the cunning, ambitious, and resourceful</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1000">0</span>
+                        <span class="stat-label">Years of Legacy</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="7">0</span>
+                        <span class="stat-label">Dark Arts Defenses</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1">0</span>
+                        <span class="stat-label">Basilisk Guardian</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="scrollToSection('founder')">
+                    Discover Our Legacy
+                    <i class="fas fa-arrow-down"></i>
+                </button>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
 
-    <section class="members fade-in" id="famousPeople">
-      <h2>Famous Members</h2>
-      <div class="member-list">
-        <div class="member">
-          <img src="./img/Severus-snape1.webp" alt="Severus Snape" />
-          <h3>Severus Snape</h3>
-          <p>Potions Professor</p>
-        </div>
-        <div class="member">
-          <img src="./img/Draco Malfoy.jpg" alt="Draco Malfoy" />
-          <h3>Draco Malfoy</h3>
-          <p>Student</p>
-        </div>
-        <div class="member">
-          <img src="img/TomRiddle.jpg" alt="Tom Riddle" />
-          <h3>Tom Riddle(Lord Voldemort)</h3>
-          <p>Dark Wizard</p>
-        </div>
-        <div class="member">
-          <img src="./img/Merlin.webp" alt="Merlin" />
-          <h3>Merlin</h3>
-          <p>Legendary Sorcerer</p>
-        </div>
-        <div class="member">
-          <img src="./img/Bellatrix_Strange.webp" alt="Merlin" />
-          <h3>Bellatrix Lestrange</h3>
-          <p>A fanatical Death Eater</p>
-        </div>
-        <div class="member">
-          <img src="./img/Horace Slughorn.jpg" alt="Merlin" />
-          <h3>Horace Slughorn</h3>
-          <p>Potions Master, creator of the Slug Club</p>
-        </div>
-      </div>
-    </section>
+     <section id="founder" class="founder-section fade-in">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">Salazar Slytherin</h2>
+                    <p class="section-subtitle">The Visionary Founder</p>
+                </header>
+                
+                <div class="founder-grid">
+                    <div class="founder-image-container">
+                        <div class="image-frame">
+                            <img src="./img/Salazar Slytherin.png" alt="Salazar Slytherin Portrait" class="founder-image">
+                        </div>
+                        <div class="founder-facts">
+                            <div class="fact-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Born: c. 980 AD</span>
+                            </div>
+                            <div class="fact-item">
+                                <i class="fas fa-wand-magic-sparkles"></i>
+                                <span>Specialty: Dark Arts & Parseltongue</span>
+                            </div>
+                            <div class="fact-item">
+                                <i class="fas fa-crown"></i>
+                                <span>Legacy: Chamber of Secrets</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <article class="founder-story">
+                        <h3>The Ambitious Founder</h3>
+                        <p>Salazar Slytherin was one of the four founding wizards of Hogwarts School of Witchcraft and Wizardry. A brilliant, ambitious, and powerful magician, he was renowned for his mastery of the dark arts and his controversial beliefs about magical bloodlines.</p>
+                        
+                        <h4>The Pure-Blood Philosophy</h4>
+                        <p>Salazar believed that only pure-blood witches and wizards should be allowed to study at Hogwarts. He feared that Muggle-borns might bring danger or weakness to the wizarding world. This belief eventually led to serious conflict with his fellow founders, especially Godric Gryffindor.</p>
+                        
+                        <h4>The Chamber of Secrets</h4>
+                        <p>Before leaving Hogwarts, Salazar secretly built the Chamber of Secrets, a hidden room deep below the castle. He placed a deadly Basilisk inside, which could only be controlled by his true heir—someone who could speak Parseltongue.</p>
+                        
+                        <div class="founder-quote">
+                            <blockquote>
+                                <i class="fas fa-quote-left"></i>
+                                "We'll teach just those whose ancestry is purest."
+                                <footer>— Salazar Slytherin</footer>
+                            </blockquote>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-    <section class="traits fade-in" id="traits">
-      <h2>Traits of Slytherin Students</h2>
-      <ul>
-        <li>
-          <strong>Ambition:</strong> Slytherins are known for their strong
-          desire to achieve their goals and rise to power.
-        </li>
-        <li>
-          <strong>Cunning:</strong> They are strategic thinkers, often finding
-          clever ways to overcome obstacles.
-        </li>
-        <li>
-          <strong>Resourcefulness:</strong> Slytherins are adept at making the
-          most of their resources and adapting to changing situations.
-        </li>
-        <li>
-          <strong>Leadership:</strong> Many Slytherins possess natural
-          leadership qualities, often taking charge in group situations.
-        </li>
-        <li>
-          <strong>Loyalty:</strong> While they may be ambitious, Slytherins are
-          also fiercely loyal to those they consider friends or allies.
-        </li>
-      </ul>
-    </section>
-    <section class="about fade-in" id="about">
-      <div class="">
-        <div class="">
-          <h2>About Slytherin House</h2>
-          <p>
-            Slytherin is one of the four houses at Hogwarts School of Witchcraft
-            and Wizardry, founded by the powerful and ambitious Salazar
-            Slytherin. Known for its emblematic serpent and its signature green
-            and silver colors, the house is closely associated with traits such
-            as:
-          </p>
-        </div>
-        <div class="two">
-          <div class="animal">
-            <img class="snake" src="./img/snake.jpg" alt="" srcset="">
-            <p>
-              The serpent, Slytherin's emblematic animal, symbolizes wisdom,
-              power, and transformation. Salazar Slytherin could speak
-              Parseltongue—the language of snakes—and chose the serpent to
-              represent his house's magical strength and elite vision.
-            </p>
-          </div>
-          <div class="">
-            <img class="common-room" src="./img/Slytherin_Common_Room_CoS.webp" alt="">
-            <p>The Slytherin common room lies beneath the Black Lake, giving it an
-         green glow. With its underwater location, dark stone walls, and
-        low lighting, the common room has a mysterious, ancient charm.</p>
-          </div>
-          
-        </div>
-      </div>
-    </section>
+                      <section id="traits" class="traits fade-in">
+                <div class="container">
+                    <h2 class="section-title ">House Traits</h2>
+                    <div class="traits-grid">
+                        <div class="trait-card fade-in">
+                            <div class="trait-icon">⚡</div>
+                            <h3>Ambition</h3>
+                            <p>Slytherins are driven by their desire to achieve greatness. We set high goals and work tirelessly to reach them, never settling for mediocrity.</p>
+                        </div>
+                        <div class="trait-card fade-in">
+                            <div class="trait-icon">🧠</div>
+                            <h3>Cunning</h3>
+                            <p>We possess sharp minds and strategic thinking. Slytherins can navigate complex situations with intelligence and find creative solutions to challenges.</p>
+                        </div>
+                        <div class="trait-card fade-in">
+                            <div class="trait-icon">👑</div>
+                            <h3>Leadership</h3>
+                            <p>Natural-born leaders, Slytherins have the charisma and determination to guide others toward success and inspire loyalty in their followers.</p>
+                        </div>
+                        <div class="trait-card fade-in">
+                            <div class="trait-icon">🛡️</div>
+                            <h3>Resourcefulness</h3>
+                            <p>We excel at making the most of available resources and opportunities. Slytherins are adaptable and can thrive in any circumstances.</p>
+                        </div>
+                        <div class="trait-card fade-in">
+                            <div class="trait-icon">🎯</div>
+                            <h3>Determination</h3>
+                            <p>Once a Slytherin sets their mind to something, nothing can stop them. We possess unwavering focus and persistence in pursuing our objectives.</p>
+                        </div>
+                        <div class="trait-card fade-in">
+                            <div class="trait-icon">🤝</div>
+                            <h3>Loyalty</h3>
+                            <p>Despite misconceptions, Slytherins are deeply loyal to those who earn their respect and trust. We value meaningful relationships and alliances.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+   <section id="members" class="members-section fade-in">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">Notable Alumni</h2>
+                    <p class="section-subtitle">Distinguished members who shaped wizarding history</p>
+                </header>
+                
+                <div class="members-gallery">
+                    <div class="member-card" data-member="snape">
+                        <div class="member-image">
+                            <img src="./img/snape.webp" alt="Severus Snape">
+                            <div class="member-overlay">
+                                <button class="view-details-btn">
+                                    <i class="fas fa-eye"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Severus Snape</h3>
+                            <p class="member-role">Potions Master</p>
+                            <div class="member-achievements">
+                                <span class="achievement">Half-Blood Prince</span>
+                                <span class="achievement">Double Agent</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card" data-member="draco">
+                        <div class="member-image">
+                            <img src="./img/Draco Malfoy.jpg" alt="Draco Malfoy">
+                            <div class="member-overlay">
+                                <button class="view-details-btn">
+                                    <i class="fas fa-eye"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Draco Malfoy</h3>
+                            <p class="member-role">Student & Prefect</p>
+                            <div class="member-achievements">
+                                <span class="achievement">Quidditch Seeker</span>
+                                <span class="achievement">Inquisitorial Squad</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card" data-member="riddle">
+                        <div class="member-image">
+                            <img src="./img/TomRiddle2.jpg" alt="Tom Riddle">
+                            <div class="member-overlay">
+                                <button class="view-details-btn">
+                                    <i class="fas fa-eye"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Tom Riddle</h3>
+                            <p class="member-role">Former Student</p>
+                            <div class="member-achievements">
+                                <span class="achievement">Head Boy</span>
+                                <span class="achievement">Heir of Slytherin</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card" data-member="merlin">
+                        <div class="member-image">
+                            <img src="./img/Merlin.webp" alt="Merlin">
+                            <div class="member-overlay">
+                                <button class="view-details-btn" >
+                                    <i class="fas fa-eye"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Merlin</h3>
+                            <p class="member-role">Legendary Wizard</p>
+                            <div class="member-achievements">
+                                <span class="achievement">Order of Merlin</span>
+                                <span class="achievement">Court Wizard</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card" data-member="bellatrix">
+                        <div class="member-image">
+                            <img src="./img/Bellatrix Lestrange.jpg" alt="Bellatrix Lestrange">
+                            <div class="member-overlay">
+                                <button class="view-details-btn" onclick=('bellatrix')">
+                                    <i class="fas fa-eye"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Bellatrix Lestrange</h3>
+                            <p class="member-role">Death Eater</p>
+                            <div class="member-achievements">
+                                <span class="achievement">Dark Arts Master</span>
+                                <span class="achievement">Azkaban Escapee</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card" data-member="slughorn">
+                        <div class="member-image">
+                            <img src="./img/Horace Slughorn.jpg" alt="Horace Slughorn">
+                            <div class="member-overlay">
+                                <button class="view-details-btn" onclick=('slughorn')">
+                                    <i class="fas fa-eye"></i> View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3>Horace Slughorn</h3>
+                            <p class="member-role">Potions Master</p>
+                            <div class="member-achievements">
+                                <span class="achievement">Slug Club</span>
+                                <span class="achievement">Felix Felicis Expert</span>
+                            </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              
+
+
+   <section id="about" class="about-section fade-in">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title">About Slytherin House</h2>
+                    <p class="section-subtitle">Discover the depths of our ancient house</p>
+                </header>
+                
+                <div class="about-grid">
+                    <article class="about-card">
+                        <div class="card-header">
+                            <h3>House Colors & Symbolism</h3>
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="card-content">
+                            <p>Slytherin's colors are emerald green and silver, representing the house's connection to water, ambition, and nobility. The serpent, our emblematic animal, symbolizes wisdom, power, and transformation.</p>
+                            <div class="color-palette">
+                                <div class="color-swatch" style="background: #0f4c3a" title="Slytherin Green"></div>
+                                <div class="color-swatch" style="background: #c0c0c0" title="Slytherin Silver"></div>
+                                <div class="color-swatch" style="background: #1a1a1a" title="Dungeon Black"></div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="about-card">
+                        <div class="card-header">
+                            <h3>Common Room</h3>
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="card-content">
+                            <p>Located beneath the Black Lake in the dungeons, our common room features an underwater view that creates an ethereal green glow. The room is adorned with dark wood, silver fixtures, and comfortable leather furniture.</p>
+                            <div class="common-room-features">
+                                <span class="feature-tag">Underwater Views</span>
+                                <span class="feature-tag">Ancient Tapestries</span>
+                                <span class="feature-tag">Warming Fires</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="about-card">
+                        <div class="card-header">
+                            <h3>House Ghost</h3>
+                            <i class="fas fa-ghost"></i>
+                        </div>
+                        <div class="card-content">
+                            <p>The Bloody Baron serves as Slytherin's house ghost. Known for his stern demeanor and the chains he wears as penance, he maintains order among Slytherin students and commands respect throughout Hogwarts.</p>
+                            <div class="ghost-facts">
+                                <div class="fact">
+                                    <strong>Real Name:</strong> Unknown
+                                </div>
+                                <div class="fact">
+                                    <strong>Death:</strong> Medieval period
+                                </div>
+                                <div class="fact">
+                                    <strong>Notable:</strong> Only ghost who can control Peeves
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <article class="about-card">
+                        <div class="card-header">
+                            <h3>House Values</h3>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="card-content">
+                            <p>While often misunderstood, Slytherin values include self-preservation, loyalty to family and friends, and the pursuit of excellence. We believe in using all means necessary to achieve our goals.</p>
+                            <ul class="values-list">
+                                <li>Ambition and drive for success</li>
+                                <li>Resourcefulness in problem-solving</li>
+                                <li>Loyalty to those who earn it</li>
+                                <li>Pride in magical heritage</li>
+                                <li>Strategic thinking and planning</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+        </section>
     
     
-      <footer>
-      <div class="socials">
-        <a target="_blank" href="https://instagram.com"><img src="./img/instagramlogo2.jpg" alt="Instagram" /></a>
-        <a target="_blank" href="https://twitter.com"><img src="./img/new-twitter-x-logo-twitter-icon-x-social-media-icon-free-png.webp" alt="Twitter" /></a>
-        <a target="_blank" href="https://facebook.com"><img src="./img/facebook-logo-facebook-icon-transparent-free-png.webp" alt="Facebook" /></a>
-      </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="./img/Slytherin-Logo.png" alt="Slytherin Crest" class="footer-logo">
+                    <h3>Slytherin House</h3>
+                    <p>Cunning, Ambitious, Resourceful</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#founder">Founder</a></li>
+                        <li><a href="#traits">Traits</a></li>
+                        <li><a href="#members">Members</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-btn" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-btn share-btn" >
+                            <i class="fas fa-share-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Slytherin House. All rights reserved. | Hogwarts School of Witchcraft and Wizardry</p>
+            </div>
+        </div>
     </footer>
+        <script src="path/to/typed.js"></script>
+    <script src="./script.js"></script>
   </body>
 </html>
